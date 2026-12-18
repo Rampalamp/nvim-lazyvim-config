@@ -6,3 +6,10 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+
+--
+--
+--vim.keymap.set("n", "<F5>", function()
+--	vim.cmd("write")
+--	vim.cmd("split | terminal make run")
+--end, { desc = "Build and run the project" })

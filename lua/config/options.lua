@@ -6,3 +6,4 @@ vim.opt.expandtab = false
 vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
 vim.g.root_spec = { { ".git", "Makefile" }, "cwd" }
+vim.o.exrc = true
